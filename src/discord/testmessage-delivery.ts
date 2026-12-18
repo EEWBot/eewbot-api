@@ -10,12 +10,7 @@ export type TestMessageBody = {
   allowed_mentions: { parse: never[] }
 }
 export type DeliveryErrorCode =
-  | 'configuration'
-  | 'missingperms'
-  | 'ratelimit'
-  | 'unknownwebhook'
-  | 'unknown'
-  | 'unavailable'
+  'configuration' | 'missingperms' | 'ratelimit' | 'unknownwebhook' | 'unknown' | 'unavailable'
 
 export class DeliveryError extends Error {
   override readonly name = 'DeliveryError'
