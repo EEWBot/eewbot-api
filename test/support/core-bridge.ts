@@ -14,7 +14,7 @@ export default {
         waitUntil: ctx.waitUntil.bind(ctx),
         passThroughOnException: ctx.passThroughOnException.bind(ctx),
         props: ctx.props,
-        access: { aud: 'synthetic-core-aud' },
+        access: { aud: 'synthetic-core-aud', getIdentity: async () => undefined },
       }
       return app.fetch(request, env, trustedContext)
     }

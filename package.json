@@ -28,15 +28,15 @@
   },
   "dependencies": {
     "discord-interactions": "4.4.0",
-    "hono": "4.13.27"
+    "hono": "5.0.3"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
     "@cloudflare/vitest-plugin": "1.12.1",
     "@cloudflare/workers-types": "5.20261216.1",
-    "@types/node": "26.6.12",
+    "@types/node": "26.6.11",
     "esbuild": "0.28.2",
-    "miniflare": "5.20261210.1",
+    "miniflare": "5.20261019.2-beta",
     "typescript": "7.0.2",
     "vitest": "5.1.2",
     "wrangler": "4.175.0"
