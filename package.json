@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "discord-interactions": "4.4.0",
-    "hono": "5.0.4"
+    "hono": "5.0.5"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
